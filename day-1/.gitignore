@@ -1,0 +1,3 @@
+*.test
+coverage.out
+/day-1
